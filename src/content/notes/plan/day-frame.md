@@ -12,42 +12,44 @@ Six tracks — Jobs, Ops (Cash Flow Autopilot), RAMS, ShubhSankalpa, Zerollet, T
 
 ## The frame (weekdays)
 
-**SPRINT RE-CUT (15 Nov → 2 Dec):** the Ops cash blitz is the centrepiece; this is the frame
-until the 2 Dec retro. The pre-sprint frame (Jobs 3h, bets rotation) resumes only if that
-retro says so.
+**The master copy lives in the hub** (`vajrapu-hub`: `FRAME` in `src/sites.js`, and its CLAUDE.md). This page mirrors it — re-cut there first, then here.
+
+**BUILD WEEK 1–5 Dec, with the early Jobs block from Wed 2 Dec** (both Shankar's calls, 1 Dec):
 
 | Block | Project | Notes |
 |---|---|---|
-| 09:00–10:00 | **Jobs — sprint maintenance** | Block A + C only (5 shortlist apps + follow-ups). The shortlist lands ~9:04. |
-| 10:00–12:00 | **Ops · Blitz A — live selling** | Warm calls, CA calls, booked demos. No building. |
-| 12:00–12:30 | Lunch / family | Real break, not overflow. |
-| 12:30–14:30 | **Ops · Blitz B — close & deliver** | Proposals same day; n8n builds only for paid work. |
-| 14:30–16:30 | **RAMS loop** | Matches the UK-morning send window. |
+| 04:00–08:00 | **Jobs — the early block** | Apply 10 (04:00–05:30: the day's five, then five from the backlog) · the course, 45 minutes · proof to 07:45 · inbox + the four numbers. 08:00 is a hard stop. The shortlist lands at about 03:00. |
+| 10:00–13:30 | **Sankalpa + KDP build** | Build A 10–12 · lunch 12:00–12:30 · Build B 12:30–13:30. Build week only — hard stop Sat 5 Dec. |
+| 13:30–14:30 | **Ops** | Replies first, then 20 sends. No blitz this week. |
+| 14:30–16:30 | **RAMS loop** | Matches the UK-morning send window. 20 sends. |
 | 16:30–17:00 | Buffer | Calls, tea, the unexpected. |
-| 17:00–19:00 | **Zerollet testing** | Daily, 2h — the investor commitment. Tring manual tests ride fix-session waits. Bets rotation paused. |
+| 17:00–19:00 | **Zerollet testing** | Daily, 2h — the investor commitment. |
 | Evening | Booked calls only | 19:30–22:30 IST — recruiter or Ops prospect. No calls booked = off. |
 
-≈8 planned hours against a 9-hour ceiling; the buffer and lunch absorb life. **Saturday:** Jobs Block A + week review; one bet slot if fresh. **Sunday:** rest (the rest day is in the plan, so the streak survives it).
+**That is 12 planned hours against a 9-hour ceiling — three over, knowingly, to Sat 5 Dec.** The early block was started inside the build week by choice. From Mon 7 Dec the desk build ends and the frame is 9 hours again *as long as the freed 10:00–13:30 stays empty*: the early block has already spent those hours. The 2 Dec retro decides.
+
+**Saturday:** the early block, light — apply 10, three referral asks, the week's stories aloud, the week's numbers (done by about 06:45). **Sunday:** rest; the rest day is in the plan.
+
+*Before this: from 15 Nov to 1 Dec, Jobs held 09:00–10:00 while the Ops blitz ran 10:00–14:30.*
 
 ## The rules
 
 1. **A project plans only inside its block.** If the backlog doesn't fit, cut scope or push days — never borrow another block.
 2. **The rotating bets ship increments.** One slot = one finished chunk (a test pass, one page, one SEO fix) — not "planning".
 3. **Holiday / travel mode:** Jobs Block A (45m) + RAMS inbox (15m). Everything else pauses without guilt; slipped tasks move to the next light day with a one-line marker (the ops "checkout" convention).
-4. **Re-cut at known dates, not daily.** The 15 Nov re-cut happened (this sprint frame). Next: the **Day-14 retro** here (~26 Nov) and the **Ops Day-30 retro (2 Dec)**, which decides December: Ops ≥ ₹5L collected → Ops leads and Jobs stays at 1h; Ops < ₹2L → Jobs returns to the full 3h as the debt anchor. If a job lands, this block becomes interviews and the frame is re-drawn around the notice period.
+4. **Re-cut at known dates, not daily.** Re-cuts so far: 15 Nov (the Ops blitz frame) and 1 Dec (the build week, then the early Jobs block the same evening). Next: the **Ops Day-30 retro (2 Dec)**, which sets the frame from Mon 7 Dec — Ops ≥ ₹5L collected → Ops leads; Ops < ₹2L → Jobs is the debt anchor — and the **jobs retro on Tue 15 Dec (Day 33)**, which drafts the next 14 days. If a job lands, this block becomes interviews and the frame is re-drawn around the notice period.
+5. **A plan never runs out.** The first jobs plan ended on Day 14 (26 Nov) with nothing drafted behind it: no cards on the Today page or the hub for five days, and the day's five never surfaced. The last day of every block carries the card that drafts the next one; the hub turns a card amber when its plan has ended or is within two days of ending.
 
 ## The paste-header (put this in every project's CLAUDE.md)
 
 ```
 ## The capacity frame (shared across all projects — plan inside it)
-Shankar runs six tracks in fixed daily blocks (max 9 working hours, family and
-calls come out of the same day): Jobs 09:00–12:00 · Ops 12:30–14:30 ·
-RAMS 14:30–16:30 · rotating bet 17:00–18:00 (ShubhSankalpa Mon, Zerollet Wed,
-TringRX Fri) · evenings only for booked recruiter calls.
+Shankar runs his tracks in fixed daily blocks (max 9 working hours, family and
+calls come out of the same day). The blocks themselves are the hub's to state:
+vajrapu-hub CLAUDE.md and FRAME in its src/sites.js are the master copy.
 THIS project's budget: <ITS BLOCK>. Plan tasks for this project inside that
 block only. If the backlog doesn't fit, cut scope or push days out — never
-assume extra hours and never absorb another project's block. The full frame
-and its rules live in the jobs tracker at /notes/plan/day-frame/.
+assume extra hours and never absorb another project's block.
 ```
 
-Fill `<ITS BLOCK>` per repo: Ops `12:30–14:30 daily`, RAMS `14:30–16:30 daily`, each bet `one 17:00–18:00 slot per week`. Once the header is in a repo's CLAUDE.md, every planning session there inherits the budget automatically — isolation intact, overcommitment gone.
+Fill `<ITS BLOCK>` per repo from the hub's frame as it stands that week. Once the header is in a repo's CLAUDE.md, every planning session there inherits the budget automatically — isolation intact, overcommitment gone.

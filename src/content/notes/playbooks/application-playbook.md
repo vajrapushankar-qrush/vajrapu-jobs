@@ -6,9 +6,10 @@ order: 1
 
 ## The daily 10
 
-- **5 from the scheduled shortlist** (lands ~9:04 IST in Claude as a message + a dated file). The run has already bucketed them P1/P2/P3 and drafted an application note each.
-- **5 sourced live** — the [[playbooks/linkedin-sourcing|saved searches]], newest first, posted ≤14 days.
-- **P3 long shots: 2 max** count toward the 10. They feel productive and convert worst.
+- **5 from the scheduled shortlist** — they land at about 03:00 IST as five apply-cards on the Today page (and in Claude as a message + a dated file). The run has already bucketed them P1/P2/P3 and drafted an application note each.
+- **5 from the backlog**, until it is cleared (about Sat 12 Dec): the roles shortlisted between 21 Nov and 1 Dec that nobody applied to, queued P1 first, right under the day's five on the Today page. A tick on a backlog card means *dealt with* — applied, or the posting had closed.
+- After the backlog: **5 sourced live** — the [[playbooks/linkedin-sourcing|saved searches]], newest first, posted ≤14 days.
+- **P3 long shots: 2 max** count toward the 10. They feel productive and convert worst. The backlog offers one optional long shot a day; it counts toward the two.
 
 ## Per application (10 minutes, hard cap)
 
@@ -31,7 +32,7 @@ Sentence 1: the role, named. Sentence 2: the intersection (12y SAP finance + 3y 
 ## What never happens
 
 - No per-role CV. No cover letters unless the form physically requires one (then: the application note, expanded by one sentence).
-- No applications outside the 09:00–12:00 block. Evening energy goes to booked calls, not more forms.
+- No applications outside the 04:00–08:00 block. Evening energy goes to booked calls, not more forms.
 - No ghosting shame-spirals: Rejected / closed is a status, not a verdict. Log it, next.
 
 ## The four numbers (Block E, out loud)

@@ -11,7 +11,7 @@ import { PLAN } from '../tasks.config';
     <h1 id="dayline">Loading…</h1>
     <p class="muted" id="weekline"></p>
     <div class="cta">
-      <a class="btn primary" href="/tasks/">Full 14-day plan</a>
+      <a class="btn primary" href="/tasks/">The full plan</a>
       <a class="btn" href="/crm/">Applications</a>
       <a class="btn" href="/notes/">Notes</a>
     </div>
@@ -31,7 +31,7 @@ import { PLAN } from '../tasks.config';
       </div>
     ))}
     <p class="fnote muted">
-      Each project plans only inside its block — this sprint owns 09:00–12:00 and nothing else.
+      Each project plans only inside its block — this sprint owns 04:00–08:00 and nothing else.
       Travel/festival day? Minimum viable day = Block A here + the RAMS inbox; mark it and move on.
       <a href="/notes/plan/day-frame/">The frame, its rules, and the holiday mode →</a>
     </p>
@@ -42,12 +42,12 @@ import { PLAN } from '../tasks.config';
   <div class="notice" id="carried" style="display:none"></div>
 
   <h2 class="section">Today's tasks</h2>
-  <p class="muted" id="noToday" style="display:none">Today is outside the plan's dates. Open the <a href="/tasks/">full plan</a> — or move <code>startDate</code> in <code>src/site.config.ts</code>.</p>
+  <p class="notice" id="noToday" style="display:none"><b>The plan has no day for today — it has run out.</b> Until the next days are drafted into <code>src/tasks.config.ts</code>, the day's five have nowhere to land and nothing shows here or on the hub. Tell Claude: "draft the next 14 days for the jobs plan." The <a href="/tasks/">full plan</a> still has every earlier day.</p>
   {PLAN.map((d) => <TaskDay d={d} hidden />)}
 
   <h2 class="section">Everything else</h2>
   <div class="grid">
-    <a class="card tile" href="/tasks/"><h3>Tasks</h3><p>The 14-day sprint, day by day. Tick things off anywhere; it syncs.</p></a>
+    <a class="card tile" href="/tasks/"><h3>Tasks</h3><p>The sprint, day by day. Tick things off anywhere; it syncs.</p></a>
     <a class="card tile" href="/crm/"><h3>Applications</h3><p>Every application with status, follow-up dates and one-tap copies of the notes and nudges.</p></a>
     <a class="card tile" href="/notes/"><h3>Notes</h3><p>The vault: the standard CV, positioning, sourcing searches, STAR stories, the day frame.</p></a>
     <a class="card tile" href="/notes/playbooks/linkedin-sourcing/"><h3>Saved searches</h3><p>The five LinkedIn searches and the board list for Block B, ready to run.</p></a>

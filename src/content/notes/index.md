@@ -6,7 +6,7 @@ order: 1
 
 ## The system
 
-- **Tasks** (`/tasks/`) — the 14-day sprint, day by day. Ticks save to the shared database, so phone and laptop agree. Tasks live in `src/tasks.config.ts`.
+- **Tasks** (`/tasks/`) — the sprint, day by day. Ticks save to the shared database, so phone and laptop agree. Tasks live in `src/tasks.config.ts`.
 - **Notes** (this vault) — markdown files in `src/content/notes/`. Edit on GitHub from the phone, push, live in a minute. Wikilinks work: `[[plan/standard-cv]]`.
 - **Applications** (`/crm/`) — every application with status, follow-up dates, and the exact message to copy for where it stands. The wording lives in `public/messages.js`.
 

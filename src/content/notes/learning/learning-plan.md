@@ -1,6 +1,6 @@
 ---
 title: "Learning plan"
-description: "45 minutes a day inside Block D: the Udemy course, the SAP AI stack, and FDE drills — proof over certificates."
+description: "The course at 45 minutes a day, then a 90-minute proof slot: the story bank, the SAP AI stack, FDE drills — proof over certificates."
 order: 1
 ---
 
@@ -8,7 +8,16 @@ order: 1
 
 The learning exists to pass FDE and AI-architect interviews, not to collect certificates. Three years of shipped GenAI already outweighs any 20-hour course — Block D turns that experience into *sayable, showable* material. Proof (a public repo, a case story, crisp answers) beats completion percentages.
 
-## Track 1 — the Udemy course (Days 2, 4, 7, 9, 11)
+## Where it sits (from Wed 2 Dec)
+
+Learning was parked from 15 Nov while the jobs block was one hour. It is back, inside the early block (04:00–08:00), after the ten applications:
+
+- **05:30–06:15 — Track 1, the course.** One module, 45 minutes, timer on.
+- **06:15–07:45 — proof.** One deliverable a day from Tracks 2 and 3 and the [[learning/fde-stories|story bank]]: a STAR story written and said aloud, a technical answer, the pilot drill, the demo repo. The card on the Today page names the day's one.
+
+Sends come first, every day. The course gets its 45 minutes and no more: nobody in an interview asks whether you finished a course; they ask for the stories.
+
+## Track 1 — the Udemy course (daily, 45 minutes)
 
 The 20-hour course runs at ~45 min/day inside Block D — finished in ~3–4 weeks, **never** blocking applications (applying started on Day 1). One page of notes per module into this folder. If a module repeats what you've already shipped, skim it at 2× and say so in the notes; the course serves the sprint, not the reverse.
 

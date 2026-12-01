@@ -5,7 +5,7 @@ The private hub for the remote-job sprint (target: a remote FDE / AI Architect r
 | URL | What | Source |
 |---|---|---|
 | `/` | Today: day counter, KPI strip, **the day frame across all projects**, today's blocks with synced checkboxes | `src/pages/index.astro` |
-| `/tasks/` | The 14-day sprint, day by day; expandable steps per task; ticks sync across devices (D1) | `src/pages/tasks.astro` + `src/tasks.config.ts` |
+| `/tasks/` | The sprint, day by day (the plan must always reach past today — see CLAUDE.md); expandable steps per task; ticks sync across devices (D1) | `src/pages/tasks.astro` + `src/tasks.config.ts` |
 | `/notes/` | The vault: standard CV, positioning, playbooks, learning plan, STAR stories, the day frame | `src/content/notes/**` |
 | `/crm/` | Applications tracker (the RAMS CRM, re-labelled): statuses Applied→Interviewing→Offer, follow-ups, copy-ready notes | `src/crm.html` + `src/api/*` |
 
