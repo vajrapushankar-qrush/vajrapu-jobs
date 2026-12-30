@@ -1309,6 +1309,41 @@
       "role": "Forward Deployed Engineer (APAC — Remote: based-in Singapore/SEA/South Korea/Japan listed, India NOT named — LOCATION-RESTRICTED — LONG SHOT, though the JD names a Bangalore hub at 40% in-office; Mesh — crypto payments / on-off-ramp orchestration; senior/staff generalist, exchange/broker/payments integration patterns; posted ~22 Dec; direct Greenhouse apply)",
       "url": "https://job-boards.greenhouse.io/mesh/jobs/5518287008",
       "status": "shortlisted"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "Visara Partners (client unnamed)",
+      "role": "SAP Joule Consultant (Hyderabad — on-site, contract-to-hire, ₹20–40L; Visara Partners staffing for an unnamed client; custom Joule skills + AI agents on Joule Studio, SAP BTP, SAP Build and AI Core/gen-AI hub — grounding, human-in-the-loop approvals, S/4HANA integration via Integration Suite, FI/CO among the named domains; asks 8–12 yrs SAP/enterprise tech incl. 2 in BTP/AI; posted ~25 Dec, live on Wellfound 31 Dec with recruiter recently active)",
+      "url": "https://wellfound.com/jobs/5388605-sap-joule-consultant",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "Clarisights",
+      "role": "Forward Deployed Engineer (Bengaluru — on-site; Clarisights — performance-marketing analytics platform used by Delivery Hero, HelloFresh, Xero; Customer Success engineering: ~60% enterprise accounts / 40% building, daily work with LLMs, in-house agents and MCP connectors; asks 5–10 yrs hands-on technical; posted 15 Dec, open until 17 Jan; apply routes to Clarisights' own Teamtailor ATS)",
+      "url": "https://www.shecodes.io/jobs/forward-deployed-engineer-clarisights-154a28",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "Comprinno",
+      "role": "Forward Deployment Engineer (Pune/Bangalore offices + customer-site deputation incl. international; Comprinno — NASSCOM-incubated AWS Advanced consulting partner; designs and ships GenAI/agentic solutions on AWS — Bedrock, RAG apps, AI agents, hands-on LangChain/LangGraph/CrewAI required; asks 5–8 yrs customer-facing solution engineering/presales; undated but live apply form on the employer's own Keka ATS)",
+      "url": "https://comprinno.keka.com/careers/jobdetails/141562",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "Weekday (for a client)",
+      "role": "Forward Deployed Engineer (Bengaluru/Mumbai — on-site, ₹60–80 LPA; Weekday hiring for an unnamed client; senior backend + customer-facing deployment brief, founder/EM experience a named plus; asks 4–6+ yrs; posted 10 Sep — stale risk, CONFIRM STILL OPEN on apply; Workable apply form present per late-Dec copy)",
+      "url": "https://apply.workable.com/weekday-1/j/420986EFD6/",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "MeltPlan",
+      "role": "Forward Deployed Engineer (Bengaluru — field-facing, works on-site or closely with project teams; MeltPlan — AI planning engine for the built environment, founders ex-Innovaccer/ex-DPR Construction; deploy the product on live construction projects, configure and extend it, build lightweight tools, feed gaps back to engineering; experience band unstated — \"competitive comp + meaningful equity\"; undated, open Greenhouse apply form — confirm on open)",
+      "url": "https://job-boards.greenhouse.io/meltplan/jobs/4146435009",
+      "status": "shortlisted"
     }
   ]
 }
