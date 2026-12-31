@@ -1344,6 +1344,41 @@
       "role": "Forward Deployed Engineer (Bengaluru — field-facing, works on-site or closely with project teams; MeltPlan — AI planning engine for the built environment, founders ex-Innovaccer/ex-DPR Construction; deploy the product on live construction projects, configure and extend it, build lightweight tools, feed gaps back to engineering; experience band unstated — \"competitive comp + meaningful equity\"; undated, open Greenhouse apply form — confirm on open)",
       "url": "https://job-boards.greenhouse.io/meltplan/jobs/4146435009",
       "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-01",
+      "company": "LanceSoft India (client unnamed)",
+      "role": "SAP Joule Architect (Bengaluru — hybrid; LanceSoft India, a staffing firm, client unnamed; architect end-to-end solutions on SAP Joule and Joule Studio — reusable patterns and components, Joule integration with SAP and non-SAP systems, monitoring/observability, AI governance, security and compliance; 'extensive hands-on' experience asked, multinational experience preferred; posted 12 Nov — stale risk, CONFIRM STILL OPEN on apply; apply button present on the late-Nov copy, freehire routes to the Foundit source posting)",
+      "url": "https://freehire.me/jobs/sap-joule-architect-lancesoft-india-private-limited-gbwfrera",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-01",
+      "company": "Accenture",
+      "role": "SAP Public Cloud Solution Architect (Bengaluru — arrangement unstated; Accenture; S/4HANA Cloud Public Edition architecture — fit-to-standard workshops, cross-module design centred on FI/CO, Group Reporting and Advanced Financial Closing, clean-core extensibility on BTP, SAC/Business Data Cloud analytics, and recommending SAP Business AI + Joule use cases; header says 10–12 yrs, JD asks 15+; undated posting, live apply button on 1 Jan — applies via mycareer.accenture.com, JRID 15009863)",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=15009863_en",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-01",
+      "company": "Wipro",
+      "role": "FDE GenAI Architect (Bengaluru — client-embedded, arrangement unstated; Wipro, req Wipro-121388; build bespoke GenAI and agentic AI solutions in client landscapes — RAG and multi-agent systems with LangChain/LangGraph, MCP and A2A protocols, production-grade deployment and evals on AWS/Azure/GCP, own delivery from prototype to stable release; asks 8–10 yrs incl. 5 customer-facing deployment; req dates from early 2026 — stale risk, CONFIRM on apply via careers.wipro.com (search the title or req id) — though Wipro was posting FDE roles as recently as 24–26 Dec)",
+      "url": "https://www.themuse.com/jobs/wipro/fde-genai-architect",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-01",
+      "company": "Veeam Software",
+      "role": "Senior Forward Deployed Engineer (Bengaluru — hybrid; Veeam — Securiti AI data-security team; own technical delivery for complex accounts, lead hybrid deployments across cloud/on-prem/Kubernetes, build integrations (identity, SIEM, ITSM, APIs, data platforms) and reusable agents, automations and playbooks for the FDE team; asks 8–12+ yrs in customer-facing technical roles, strong Python/Go/TypeScript; AI agents, MCP and RAG named as bonus skills; posted 29 Dec, apply live on the 31 Dec copy via Greenhouse)",
+      "url": "https://careers.veeam.com/job/bengaluru/senior-forward-deployed-engineer/22681/105199116464",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-01",
+      "company": "Johnson & Johnson",
+      "role": "Senior Manager, Forward Deployed Engineer — Platform Engineering (Hyderabad — hybrid; Johnson & Johnson Technology, req R-097879; lead a platform-engineering team — CI/CD, IaC (Terraform), Kubernetes, GitOps, observability, SRE-style reliability and incident response — in a GxP/HIPAA-regulated pharma environment; asks 15+ yrs incl. 5+ in people leadership; posted 23 Dec, live apply via Workday; note the platform/SRE slant — the regulated-pharma and Hyderabad angles are the hook)",
+      "url": "https://www.careers.jnj.com/en/jobs/r-097879/senior-manager-forward-deployed-engineer-platform-engineering/",
+      "status": "shortlisted"
     }
   ]
 }
