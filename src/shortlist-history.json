@@ -1379,6 +1379,41 @@
       "role": "Senior Manager, Forward Deployed Engineer — Platform Engineering (Hyderabad — hybrid; Johnson & Johnson Technology, req R-097879; lead a platform-engineering team — CI/CD, IaC (Terraform), Kubernetes, GitOps, observability, SRE-style reliability and incident response — in a GxP/HIPAA-regulated pharma environment; asks 15+ yrs incl. 5+ in people leadership; posted 23 Dec, live apply via Workday; note the platform/SRE slant — the regulated-pharma and Hyderabad angles are the hook)",
       "url": "https://www.careers.jnj.com/en/jobs/r-097879/senior-manager-forward-deployed-engineer-platform-engineering/",
       "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-02",
+      "company": "Infor",
+      "role": "Forward Deployed Engineer (Hyderabad — arrangement unstated; Infor, the ERP vendor — customer-facing: find business needs, prototype, then deploy production applications and automations on Infor OS with AI and RPA, own integrations with customer systems and APIs, lead technical discovery and solution design; asks 4–6 yrs enterprise software/ERP/integration/cloud delivery, RPA/applied-AI/low-code preferred — he clears the band with room, pitch the seniority as faster ramp; listed via Hirist, posted 17 Dec, open on the 26 Dec copy — CONFIRM STILL OPEN on apply; the page's Apply routes to the source posting)",
+      "url": "https://freehire.me/jobs/forward-deployed-engineer-infor-6an5dwi7",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-02",
+      "company": "GE HealthCare",
+      "role": "Principal Forward Deployed AI Architect (Bengaluru — on-site; GE HealthCare GCC — hands-on architect taking enterprise AI from design to stable production with internal business teams and platform vendors: service-desk AI, voice and chat agents, a company-wide AI assistant on a ServiceNow-centred estate, owning reliability, evals, guardrails, monitoring, fallbacks and human oversight; asks 12+ yrs; posted 29 Dec, shown open via the employer's Built In listing on the 1 Jan directory check — the card's Apply routes to the employer posting)",
+      "url": "https://fdeindia.live/jobs/gehealthcare-principal-forward-deployed-ai-architect-bengaluru/",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-02",
+      "company": "Hexaware Technologies",
+      "role": "FDE Agentic SDLC Lead Developer (Remote — India; Hexaware, IT services & consulting — own customer solutions from proof of concept to production: Python/FastAPI AI services, RAG pipelines and agents on Azure integrated into client systems, GenAI/RAG/agent POCs and MVPs, leading technical conversations with customer stakeholders; asks 13+ yrs; pay not posted; posted 24 Dec, shown open via the employer's Built In listing on the 1 Jan directory check — the card's Apply routes to the employer posting)",
+      "url": "https://fdeindia.live/jobs/hexaware-fde-agentic-sdlc-lead-developer-remote-india/",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-02",
+      "company": "ZeroFox",
+      "role": "Senior Forward Deployment Engineer (Bangalore — arrangement unstated, explicitly no customer-site travel; ZeroFox, external-cybersecurity platform — embed with a business team, map its workflows, build AI agents, automations and integrations on shared AI platforms with evals and monitoring, ship in build–demo–refine loops, hand off with docs, runbook, tests and a named owner; asks 8+ yrs software/solutions engineering incl. 4–5 yrs applied AI, strong Python or TypeScript; Bedrock AgentCore and LLM eval/observability tools desired; posted 25 Dec, apply direct via BambooHR)",
+      "url": "https://zerofox.bamboohr.com/careers/282",
+      "status": "shortlisted"
+    },
+    {
+      "date": "2027-01-02",
+      "company": "Siemens",
+      "role": "Senior AI Forward Deployed Engineer — FDE (Bangalore/Pune — arrangement unstated, travel none/minimal, relocation not offered; Siemens; the directory card that carried it has no JD text beyond the title, so read the full description on the Siemens page before applying; posted 31 Dec — the freshest of the day; apply at jobs.siemens.com req 532101 — that employer page wasn't reachable from this run, CONFIRM it loads; if it 404s, search the title on jobs.siemens.com)",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532101",
+      "status": "shortlisted"
     }
   ]
 }
